@@ -1,0 +1,39 @@
+Node Assignment  
+Build a shopping cart application where users can add items to their cart, update item quantities, and 
+remove items. This application should include features such as user authentication, persistent 
+storage, and real-time updates. 
+Requirements 
+• User Authentication 
+o Implement user registration and login using JWT 
+o Protect your routes using authentication middleware 
+• Cart Management 
+o Show a product list page with following properties of each product  
+▪ Name 
+▪ Image 
+▪ Price 
+▪ Quantity 
+o There is an add to cart button for each product on click of which the item is added to 
+cart for the logged in user. 
+o In the cart you should be able to increase or decrease the quantity of any product 
+with + / - buttons directly in cart for each product 
+o Also you should be able to remove any product from the cart using an X icon for that 
+product in cart 
+o At the end of the shopping cart the total price of the cart is displayed and should be 
+updated live as the quantity is increased or decreased or the product is added to cart 
+or removed from cart 
+• Persist State: Use MongoDB to persist cart data 
+• Real Time Updates: Use websocket for real time cart updates 
+• Frontend Interface: Create a simple frontend using EJS templates to interact with the 
+backend API. 
+Note 
+• Refer to the wireframe mockup below for a UI sample. Feel free to enhance the UI to make it 
+more aesthetic. 
+• Update the README.md file with information about your application and steps to run it locally 
+Node Assignment 
+Deliverables 
+You can upload the code without node modules on sharepoint and share the link accordingly. Make 
+sure it should be public. 
+Wireframes Mock up 
+
+Bonus Question 
+• Add Test cases for all the routes and functionality
